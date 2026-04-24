@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+    <html>
+    <head>
+           <title>arguements objects in java script</title>
+    </head>
+    <body>
+<p>Finding the largest number with the help of arguements.</p>
+<p id="math"></p>
+<script>
+    function findMax(){
+        var i;
+        var max=0;
+        for(i=0; i<arguments.length; i++){
+            if(arguments[i]>max){
+                max=arguments[i];
+            }
+        }
+        return max;
+    }
+    document.getElementById("math").innerHTML = "the largest number is " + findMax(3, 8, 24, 577, 989);
+</script>
+    </body>
+    </html>
